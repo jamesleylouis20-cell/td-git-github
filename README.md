@@ -1,24 +1,16 @@
-\# Club cybersécurité
-
-
+# Club cybersécurité
 
 Bienvenue dans notre club de technologie et de cybersécurité.
 
-
-
-\## Objectif
-
-
+## Objectif
 
 Apprendre à collaborer avec Git et GitHub.
 
+## Activités
 
+- Initiation à Git
+- Découverte de GitHub
 
-\## Activités
+## Présentation
 
-
-
-\- Initiation à Git
-
-\- Découverte de GitHub
-
+Bienvenue au club des passionnés du numérique.
