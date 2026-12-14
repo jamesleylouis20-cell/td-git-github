@@ -1,10 +1,2 @@
-
-
-\## Activités
-
-
-
-\- Initiation à Git
-
-\- Découverte de GitHub
+Bienvenue au club des passionnés du numérique.
 
