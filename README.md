@@ -13,4 +13,6 @@ Apprendre à collaborer avec Git et GitHub.
 
 ## Présentation
 
-Bienvenue au club des passionnés du numérique.
+Bienvenue au club des passionnés du numérique.## Activites 
+- Initiation a Git
+- decouverte de GitHub
